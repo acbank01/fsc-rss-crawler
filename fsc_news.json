@@ -1,8 +1,15 @@
 {
-    "update_time": "2026-12-02 22:08:39",
+    "update_time": "2026-12-04 01:32:13",
     "source": "行政院金融監督管理委員會-重要公告",
-    "total_count": 13,
+    "total_count": 14,
     "items": [
+        {
+            "title": "115年度本國銀行內部稽核座談會情形",
+            "link": "https://www.fsc.gov.tw/ch/home.jsp?id=97&parentpath=0,2&mcustomize=multimessage_view.jsp&dataserno=202612030001&toolsflag=Y&dtable=Bulletin",
+            "description": "<div class=\"feb_link\" style=\"font-size: 1.2em;\">\n<p style=\"text-indent: 36px;\">為強化與本國銀行之溝通交流，並提升內部稽核執行效能，檢查局於115年11月17日邀請38家本國銀行及中華郵政公司之獨立董事、總稽核及稽核人員進行座談。</p>\n\n<p style=\"text-indent: 36px;\">本次座談會由檢查局分享「利害關係人交易與內控查核缺失態樣」、「存款開戶及交易監控作業查核缺失態樣(含個資安全保護宣導)」及「OBU帳戶及信用卡交易潛藏洗錢風險態樣(含反詐騙宣導)」，並由政風室及人事室分別就廉政及性平議題進行宣導。</p>\n\n<p style=\"text-indent: 36px;\">透過本次座談會之雙向交流，有助業者瞭解本會監理立場及檢查方向，未來仍將持續適時舉辦類似座談會，加強與業者之意見溝通。</p>\n\n<p style=\"text-indent: 36px;\">本次座談會議程已置於檢查局「重要公告」及「稽核專區」網頁：意見交流＞座談會或說明會資訊＞金控及銀行業。</p>\n</div>",
+            "published": "Thu, 03 Dec 2026 00:00:00 GMT",
+            "id": "https://www.fsc.gov.tw/ch/home.jsp?id=97&amp;parentpath=0,2&amp;mcustomize=multimessage_view.jsp&amp;dataserno=202612030001&amp;toolsflag=Y&amp;dtable=Bulletin"
+        },
         {
             "title": "115年度證券投資信託業內部稽核座談情形",
             "link": "https://www.fsc.gov.tw/ch/home.jsp?id=97&parentpath=0,2&mcustomize=multimessage_view.jsp&dataserno=202611250001&toolsflag=Y&dtable=Bulletin",
