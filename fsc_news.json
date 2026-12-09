@@ -1,8 +1,15 @@
 {
-    "update_time": "2026-12-08 11:23:17",
+    "update_time": "2026-12-09 12:04:17",
     "source": "行政院金融監督管理委員會-重要公告",
-    "total_count": 14,
+    "total_count": 15,
     "items": [
+        {
+            "title": "115年度保險業內部稽核座談情形",
+            "link": "https://www.fsc.gov.tw/ch/home.jsp?id=97&parentpath=0,2&mcustomize=multimessage_view.jsp&dataserno=202612090001&toolsflag=Y&dtable=Bulletin",
+            "description": "<div class=\"feb_link\" style=\"font-size: 1.2em;\">\n<p style=\"text-indent: 36px;\">為強化與保險業者之溝通，並提升保險業內部稽核執行效能，檢查局於115年11月24日邀請產險公會、壽險公會及壽險、產險與再保險公司之總稽核及稽核人員進行座談，並邀請獨立董事參與，俾利獨立董事更瞭解稽核業務與主管機關監理措施。</p>\n\n<p style=\"text-indent: 36px;\">本次座談議題包括由保險業者進行運用人工智慧(AI)協助稽核工作執行實務分享，接著由檢查局簡報金融消費者保護暨保險商品管理作業查核缺失態樣及不動產投資管理作業查核缺失態樣(含個資保護暨反詐騙宣導)，以利與會者相互學習、交流經驗；另由政風室及人事室分別進行廉政及性別平等議題宣導。會中併就業者提出之相關問題，逐一回應並充分溝通，以協助業者強化內部控制及稽核作業。</p>\n\n<p style=\"text-indent: 36px;\">藉由本次座談會之雙向交流，有助業者瞭解本會監理立場及檢查方向，未來仍將持續適時舉辦類似座談會，加強與業者之意見溝通。</p>\n\n<p style=\"text-indent: 36px;\">本次座談會議程已置於檢查局「重要公告」及「稽核專區」網頁：意見交流＞座談會或說明會資訊＞保險業。</p>\n</div>",
+            "published": "Wed, 09 Dec 2026 00:00:00 GMT",
+            "id": "https://www.fsc.gov.tw/ch/home.jsp?id=97&amp;parentpath=0,2&amp;mcustomize=multimessage_view.jsp&amp;dataserno=202612090001&amp;toolsflag=Y&amp;dtable=Bulletin"
+        },
         {
             "title": "115年度本國銀行內部稽核座談會情形",
             "link": "https://www.fsc.gov.tw/ch/home.jsp?id=97&parentpath=0,2&mcustomize=multimessage_view.jsp&dataserno=202612030001&toolsflag=Y&dtable=Bulletin",
